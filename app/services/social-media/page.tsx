@@ -36,9 +36,9 @@ const faqSchema = {
 };
 
 export const metadata: Metadata = {
-  title: "Social Media Agency Malaysia",
+  title: "Social Media Management Agency Malaysia",
   description:
-    "Social media agency for Malaysian businesses on Facebook, Instagram, TikTok, LinkedIn, and Xiaohongshu — content strategy, creative, and community management on a monthly retainer. Serving businesses across Malaysia, including Penang, Petaling Jaya, Kuala Lumpur, and Johor Bahru.",
+    "Social media management agency for Malaysian businesses on Facebook, Instagram, TikTok, LinkedIn, and Xiaohongshu — content strategy, creative, and community management on a monthly retainer. Serving businesses across Malaysia, including Penang, Petaling Jaya, Kuala Lumpur, and Johor Bahru.",
   keywords: [
     "social media agency Malaysia",
     "social media management Malaysia",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "https://millecube.com/services/social-media" },
   openGraph: {
-    title: "Social Media Agency Malaysia — Millecube",
+    title: "Social Media Management Agency Malaysia — Millecube",
     description: "Content strategy, creative, and community management for Malaysian brands on Facebook, Instagram, TikTok, LinkedIn, and Xiaohongshu.",
     url: "https://millecube.com/services/social-media",
     images: [{ url: "/logo-3d.png", width: 500, height: 500, alt: "Millecube Digital" }],
