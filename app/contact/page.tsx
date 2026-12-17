@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 export const metadata: Metadata = {
   title: "Contact Millecube Digital",
   description:
-    "Talk to Millecube Digital about your Malaysian business. WhatsApp, email, or fill in the form — we will look at your current setup and tell you honestly whether we are the right fit.",
+    "Talk to Millecube Digital by WhatsApp, email or form. We'll review your current setup and tell you honestly whether we're the right fit for your business.",
   alternates: { canonical: "https://millecube.com/contact" },
   openGraph: {
     title: "Contact Millecube Digital — Digital Marketing Agency Malaysia",
@@ -243,7 +243,7 @@ export default function ContactPage() {
                 style={{
                   display: "inline-block",
                   fontFamily: "var(--font-montserrat)",
-                  fontSize: "9px",
+                  fontSize: "11px",
                   fontWeight: 700,
                   letterSpacing: "0.22em",
                   textTransform: "uppercase",

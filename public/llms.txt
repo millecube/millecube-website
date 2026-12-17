@@ -1,20 +1,27 @@
 # Millecube Digital
 
 > Technical-first digital marketing agency based in Penang, Malaysia.
-> Legal entity: Cadoo Venture Sdn. Bhd. Last updated: 2026-10-08.
+> Legal entity: Cadoo Venture Sdn. Bhd. Last updated: 2026-12-17.
 
+Millecube Digital is a digital marketing agency in George Town, Penang, serving businesses across Malaysia.
 We specialise in paid media, marketplace management, and measurable digital marketing for
 Malaysian SMEs and growing brands. All work is tracked to revenue, not just impressions.
 
 ## Services
 
 - [Media Advertisement](https://millecube.com/services/media-advertisement): Meta Ads (Facebook & Instagram) and Google Ads — full-funnel campaign strategy, creative, and reporting
+- [Google Ads](https://millecube.com/services/google-ads): Search, Performance Max and Shopping campaigns, from RM2,000/mo management
 - [Marketplace Management](https://millecube.com/services/marketplace-management): Shopee, Lazada, and TikTok Shop — listings, ads, and chat
 - [Social Media Marketing](https://millecube.com/services/social-media): organic strategy, content calendar, and community management
 - [SEO](https://millecube.com/services/seo): technical SEO, on-page optimisation, and local search (Google Business Profile)
 - [Website & Landing Pages](https://millecube.com/services/website): Next.js, WordPress, and Webflow — built for conversion
 - [Content & Creative](https://millecube.com/services/content-creative): ad creatives, copywriting, short-form video, and campaign concepts
 - [Branding & Strategy](https://millecube.com/services/branding-strategy): brand positioning, identity design, and 90-day marketing strategy
+
+## Penang
+
+- [Digital Marketing Agency Penang](https://millecube.com/digital-marketing-agency-penang): Meta Ads, Google Ads, social media, SEO and marketplace management for Penang businesses, from our George Town office
+- [Web Design Penang](https://millecube.com/web-design-penang): business websites, landing pages and online stores for Penang businesses, fixed-price quotes
 
 ## Who We Serve
 
@@ -57,6 +64,10 @@ Malaysian SMEs who are serious about measurable growth. Typical clients:
 - [All Services](https://millecube.com/services): full service list
 
 ## Frequently Asked Questions
+
+Q: Is Millecube a digital marketing agency in Penang?
+A: Yes. Millecube Digital (Cadoo Venture Sdn. Bhd.) is based at 2-5-9, Gat Lebuh Macallum,
+   10300 George Town, Penang, and serves businesses across Penang and Malaysia.
 
 Q: How much does digital marketing cost in Malaysia?
 A: Paid media management at Millecube starts from RM2,000 per month per channel.

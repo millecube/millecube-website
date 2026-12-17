@@ -23,7 +23,7 @@ const POSTS: BlogPostSummary[] = [
     title: "Facebook Ads for Malaysian SMEs: A 2026 Starter Guide",
     excerpt:
       "How to move from boosting posts to real campaigns in Ads Manager: objectives, MYR budgets, WhatsApp lead tracking, and the rules worth knowing this year.",
-    image: "/blog-facebook-ads-malaysia-hero.png",
+    image: "/blog-facebook-ads-malaysia-hero.jpg",
     tag: "Meta Ads",
     readTime: "10 min read",
   },
@@ -32,7 +32,7 @@ const POSTS: BlogPostSummary[] = [
     title: "What Does a Digital Marketing Agency in Malaysia Do?",
     excerpt:
       "The seven disciplines it actually covers, real DOSM figures on Malaysia's digital economy, and how to verify an agency is legitimate before you sign anything.",
-    image: "/blog-digital-marketing-agency-malaysia-hero.png",
+    image: "/blog-digital-marketing-agency-malaysia-hero.jpg",
     tag: "Digital Marketing",
     readTime: "9 min read",
   },
@@ -122,7 +122,7 @@ export default function BlogIndex() {
                       background: "#FFD600",
                       color: "#061f17",
                       fontFamily: "var(--font-montserrat)",
-                      fontSize: "10px",
+                      fontSize: "11.5px",
                       fontWeight: 700,
                       letterSpacing: "0.04em",
                       textTransform: "uppercase",

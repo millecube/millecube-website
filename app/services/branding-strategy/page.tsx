@@ -2,11 +2,41 @@ import type { Metadata } from "next";
 import InnerHero from "@/components/InnerHero";
 import ServiceContent from "@/components/ServiceContent";
 import CtaStrip from "@/components/CtaStrip";
+import ServiceSchema from "@/components/ServiceSchema";
+
+const faqs = [
+  {
+    q: "What does a branding agency in Malaysia actually deliver?",
+    a: "Brand positioning (who you serve and why you are different), a visual identity (logo, colours, typography), brand guidelines so everyone uses it consistently, and a 90-day marketing plan that puts the brand to work across your channels.",
+  },
+  {
+    q: "Do I need branding before running ads?",
+    a: "If customers cannot tell what makes you different, ads cost more to convert because every click starts from zero trust. Clear positioning makes every ringgit of ad spend work harder. That is why we often fix positioning before scaling ad budgets.",
+  },
+  {
+    q: "We already have a logo. Can you just help with strategy?",
+    a: "Yes. Many clients keep their existing logo and engage us only for positioning, messaging and the 90-day marketing strategy.",
+  },
+  {
+    q: "Do you work with businesses in Penang and Kuala Lumpur?",
+    a: "Yes. We are based in George Town, Penang and work with brands across Malaysia, including the Klang Valley, in person or online.",
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
 
 export const metadata: Metadata = {
   title: "Branding & Brand Strategy Malaysia",
   description:
-    "Brand strategy consulting, positioning, visual identity, and 90-day marketing strategy for Malaysian SMEs across Malaysia, including Penang and Kuala Lumpur. Define what you stand for before you spend on ads.",
+    "Branding agency in Malaysia: brand strategy, positioning, visual identity and a 90-day marketing plan for SMEs. Know what you stand for before you spend.",
   keywords: [
     "branding agency Malaysia",
     "brand strategy agency Malaysia",
@@ -31,8 +61,14 @@ export const metadata: Metadata = {
 export default function BrandingStrategyPage() {
   return (
     <main>
+      <ServiceSchema name="Branding & Brand Strategy" description="Branding agency in Malaysia: brand strategy, positioning, visual identity and a 90-day marketing plan for SMEs. Know what you stand for before you spend." slug="branding-strategy" />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <InnerHero
         bgImage="/hero-bg.webp"
+        labelAsH1
         label="BRANDING AGENCY MALAYSIA"
         title="Know what you stand for before you spend on ads."
         subtitle="A branding agency and brand strategy consultancy for businesses across Malaysia, including Penang and Kuala Lumpur — we build brand positioning, visual identity, and go-to-market strategy for companies ready to grow with clarity, not guesswork."
@@ -100,6 +136,7 @@ export default function BrandingStrategyPage() {
           "Messaging framework",
         ]}
         ctaText="Build my brand"
+        faqs={faqs}
       />
       <CtaStrip />
     </main>

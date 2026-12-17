@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy Policy for Millecube Digital (Cadoo Venture Sdn. Bhd.) — how we collect, use, and protect your personal data in compliance with Malaysia's Personal Data Protection Act 2010.",
+  description: "How Millecube Digital (Cadoo Venture Sdn. Bhd.) collects, uses and protects your personal data under Malaysia's Personal Data Protection Act 2010.",
   alternates: { canonical: "https://millecube.com/privacy" },
 };
 
@@ -26,7 +26,7 @@ export default function PrivacyPage() {
           lineHeight: 1.75,
         }}
       >
-        <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.2em", color: "#07503c", marginBottom: "16px", textTransform: "uppercase" }}>
+        <p style={{ fontSize: "12px", fontWeight: 700, letterSpacing: "0.2em", color: "#07503c", marginBottom: "16px", textTransform: "uppercase" }}>
           Legal
         </p>
         <h1 style={{ fontFamily: "var(--font-bebas)", fontSize: "clamp(36px, 5vw, 60px)", fontWeight: 800, color: "#061f17", lineHeight: 1.05, marginBottom: "8px" }}>

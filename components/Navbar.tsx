@@ -200,7 +200,7 @@ export default function Navbar() {
                     <p
                       style={{
                         fontFamily: "var(--font-montserrat)",
-                        fontSize: "10px",
+                        fontSize: "11.5px",
                         fontWeight: 700,
                         letterSpacing: "0.18em",
                         textTransform: "uppercase",
@@ -285,7 +285,7 @@ export default function Navbar() {
                   onClick={() => setServicesOpen(false)}
                   style={{
                     fontFamily: "var(--font-montserrat)",
-                    fontSize: "11px",
+                    fontSize: "12px",
                     fontWeight: 700,
                     letterSpacing: "0.10em",
                     textTransform: "uppercase",

@@ -12,7 +12,7 @@ const AUTHOR_NAME = "Zack Kho";
 const AUTHOR_ROLE = "Head of Marketing";
 
 export const metadata: Metadata = {
-  title: "Facebook Ads for Malaysian SMEs: A 2026 Starter Guide",
+  title: { absolute: "Facebook Ads for Malaysian SMEs: 2026 Starter Guide" },
   description:
     "A practical Facebook ads Malaysia guide for SMEs: boost vs Ads Manager, objectives, MYR budgets, WhatsApp lead tracking and the 2026 rules to know.",
   keywords: [
@@ -29,14 +29,14 @@ export const metadata: Metadata = {
       "Move from boosting posts to real campaigns: objectives, MYR budgets, the learning phase, WhatsApp lead tracking and the 2026 rules to know.",
     url: "https://millecube.com/blog/facebook-ads-malaysia-sme-guide",
     type: "article",
-    images: [{ url: "/blog-facebook-ads-malaysia-hero.png", width: 1672, height: 941, alt: "Facebook Ads for Malaysian SMEs: A 2026 Starter Guide" }],
+    images: [{ url: "/blog-facebook-ads-malaysia-hero.jpg", width: 1672, height: 941, alt: "Facebook Ads for Malaysian SMEs: A 2026 Starter Guide" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Facebook Ads for Malaysian SMEs: A 2026 Starter Guide",
     description:
       "Move from boosting posts to real campaigns: objectives, MYR budgets, the learning phase, WhatsApp lead tracking and the 2026 rules to know.",
-    images: ["/blog-facebook-ads-malaysia-hero.png"],
+    images: ["/blog-facebook-ads-malaysia-hero.jpg"],
   },
 };
 
@@ -373,7 +373,7 @@ const articleSchema = {
     "A practical Facebook ads Malaysia guide for SMEs: boost vs Ads Manager, objectives, MYR budgets, WhatsApp lead tracking and the 2026 rules to know.",
   datePublished: PUBLISHED,
   dateModified: PUBLISHED,
-  image: "https://millecube.com/blog-facebook-ads-malaysia-hero.png",
+  image: "https://millecube.com/blog-facebook-ads-malaysia-hero.jpg",
   author: { "@type": "Person", name: AUTHOR_NAME, jobTitle: AUTHOR_ROLE, worksFor: { "@type": "Organization", name: "Millecube Digital" } },
   publisher: {
     "@type": "Organization",
@@ -425,7 +425,7 @@ export default function FacebookAdsMalaysiaSmeGuide() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
           <Image
-            src="/author-zack-kho.png"
+            src="/author-zack-kho.jpg"
             alt={AUTHOR_NAME}
             width={40}
             height={40}
@@ -459,7 +459,7 @@ export default function FacebookAdsMalaysiaSmeGuide() {
           }}
         >
           <Image
-            src="/blog-facebook-ads-malaysia-hero.png"
+            src="/blog-facebook-ads-malaysia-hero.jpg"
             alt="Facebook Ads for Malaysian SMEs: A 2026 Starter Guide"
             fill
             priority

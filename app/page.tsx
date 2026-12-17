@@ -11,7 +11,7 @@ import CtaStrip from "@/components/CtaStrip";
 export const metadata: Metadata = {
   title: { absolute: "Meta Ads & Social Media Agency Malaysia — Millecube" },
   description:
-    "Millecube is a technical-first Meta Ads and social media agency in Penang, Malaysia. We manage Facebook & Instagram Ads, social media, Google Ads, Shopee, Lazada, and TikTok Shop — tracked to every ringgit, no contract.",
+    "Meta Ads and social media agency in Malaysia. Facebook & Instagram Ads, social media, Google Ads and TikTok Shop — tracked to every ringgit, no contract.",
   keywords: [
     "Meta Ads agency Malaysia",
     "Facebook ads agency Malaysia",

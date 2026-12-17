@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import InnerHero from "@/components/InnerHero";
 import ServiceContent from "@/components/ServiceContent";
 import CtaStrip from "@/components/CtaStrip";
+import ServiceSchema from "@/components/ServiceSchema";
 
 const faqs = [
   {
@@ -38,7 +39,7 @@ const faqSchema = {
 export const metadata: Metadata = {
   title: "Social Media Management Agency Malaysia",
   description:
-    "Social media management agency for Malaysian businesses on Facebook, Instagram, TikTok, LinkedIn, and Xiaohongshu — content strategy, creative, and community management on a monthly retainer. Serving businesses across Malaysia, including Penang, Petaling Jaya, Kuala Lumpur, and Johor Bahru.",
+    "Social media management agency in Malaysia. Strategy, content and community management for Facebook, Instagram, TikTok and Xiaohongshu. WhatsApp us today.",
   keywords: [
     "social media agency Malaysia",
     "social media management Malaysia",
@@ -65,13 +66,15 @@ export const metadata: Metadata = {
 export default function SocialMediaPage() {
   return (
     <main>
+      <ServiceSchema name="Social Media Management" description="Social media management agency in Malaysia. Strategy, content and community management for Facebook, Instagram, TikTok and Xiaohongshu. WhatsApp us today." slug="social-media" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <InnerHero
         bgImage="/hero-bg.webp"
-        label="SOCIAL MEDIA MANAGEMENT MALAYSIA"
+        labelAsH1
+        label="SOCIAL MEDIA MANAGEMENT AGENCY MALAYSIA"
         title="A feed that works while you sleep."
         subtitle="A social media management agency for Malaysian businesses on Facebook, Instagram, TikTok, LinkedIn, and Xiaohongshu — serving brands across Malaysia, including Penang, Petaling Jaya, Kuala Lumpur, and Johor Bahru, with consistent, on-brand, strategically directed content every month."
       />
@@ -152,6 +155,7 @@ export default function SocialMediaPage() {
         ]}
         ctaText="Manage my social"
         faqs={faqs}
+        relatedGuide={{ title: "Facebook Ads for Malaysian SMEs: A 2026 Starter Guide", href: "/blog/facebook-ads-malaysia-sme-guide" }}
       />
       <CtaStrip />
     </main>

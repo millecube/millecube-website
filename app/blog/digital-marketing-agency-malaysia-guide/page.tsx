@@ -21,7 +21,7 @@ const AUTHOR_NAME = "Zack Kho";
 const AUTHOR_ROLE = "Head of Marketing";
 
 export const metadata: Metadata = {
-  title: "What Does a Digital Marketing Agency in Malaysia Do?",
+  title: { absolute: "What Does a Digital Marketing Agency in Malaysia Do?" },
   description:
     "A data-backed guide to what digital marketing agencies in Malaysia actually do, what to pay, and how to verify one is legitimate before you sign anything, with real DOSM figures, not guessed stats.",
   keywords: [
@@ -38,14 +38,14 @@ export const metadata: Metadata = {
       "A data-backed guide: what agencies actually do, what to pay, and how to verify one is legitimate before you sign anything.",
     url: "https://millecube.com/blog/digital-marketing-agency-malaysia-guide",
     type: "article",
-    images: [{ url: "/blog-digital-marketing-agency-malaysia-hero.png", width: 1672, height: 941, alt: "What Does a Digital Marketing Agency in Malaysia Do?" }],
+    images: [{ url: "/blog-digital-marketing-agency-malaysia-hero.jpg", width: 1672, height: 941, alt: "What Does a Digital Marketing Agency in Malaysia Do?" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "What Does a Digital Marketing Agency in Malaysia Do?",
     description:
       "A data-backed guide: what agencies actually do, what to pay, and how to verify one is legitimate before you sign anything.",
-    images: ["/blog-digital-marketing-agency-malaysia-hero.png"],
+    images: ["/blog-digital-marketing-agency-malaysia-hero.jpg"],
   },
 };
 
@@ -242,7 +242,7 @@ const articleSchema = {
     "A data-backed guide to what digital marketing agencies in Malaysia actually do, what to pay, and how to verify one is legitimate before you sign anything.",
   datePublished: PUBLISHED,
   dateModified: PUBLISHED,
-  image: "https://millecube.com/blog-digital-marketing-agency-malaysia-hero.png",
+  image: "https://millecube.com/blog-digital-marketing-agency-malaysia-hero.jpg",
   author: { "@type": "Person", name: AUTHOR_NAME, jobTitle: AUTHOR_ROLE, worksFor: { "@type": "Organization", name: "Millecube Digital" } },
   publisher: {
     "@type": "Organization",
@@ -294,7 +294,7 @@ export default function DigitalMarketingAgencyMalaysiaGuide() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
           <Image
-            src="/author-zack-kho.png"
+            src="/author-zack-kho.jpg"
             alt={AUTHOR_NAME}
             width={40}
             height={40}
@@ -328,7 +328,7 @@ export default function DigitalMarketingAgencyMalaysiaGuide() {
           }}
         >
           <Image
-            src="/blog-digital-marketing-agency-malaysia-hero.png"
+            src="/blog-digital-marketing-agency-malaysia-hero.jpg"
             alt="What Does a Digital Marketing Agency in Malaysia Do?"
             fill
             priority

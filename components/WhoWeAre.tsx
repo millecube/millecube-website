@@ -159,7 +159,7 @@ export default function WhoWeAre() {
                 <p
                   style={{
                     fontFamily: "var(--font-montserrat)",
-                    fontSize: "10.5px",
+                    fontSize: "11.5px",
                     fontWeight: 700,
                     color: "#07503c",
                     letterSpacing: "0.1em",
@@ -209,7 +209,7 @@ export default function WhoWeAre() {
                 <p
                   style={{
                     fontFamily: "var(--font-montserrat)",
-                    fontSize: "9.5px",
+                    fontSize: "11px",
                     fontWeight: 600,
                     color: "rgba(255,255,255,0.55)",
                     letterSpacing: "0.1em",
@@ -234,7 +234,7 @@ export default function WhoWeAre() {
             <span
               style={{
                 display: "inline-block",
-                fontSize: "9.5px",
+                fontSize: "11px",
                 fontWeight: 700,
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
@@ -287,12 +287,12 @@ export default function WhoWeAre() {
             >
               <div style={{ flex: 1 }}>
                 <p style={{ fontFamily: "var(--font-bebas)", fontSize: "36px", fontWeight: 800, color: "#07503c", lineHeight: 1, letterSpacing: "-0.02em", margin: 0 }}>35+</p>
-                <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "9px", fontWeight: 700, color: "rgba(7,80,60,0.68)", letterSpacing: "0.14em", textTransform: "uppercase", marginTop: "4px" }}>Brands Served</p>
+                <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "11px", fontWeight: 700, color: "rgba(7,80,60,0.68)", letterSpacing: "0.14em", textTransform: "uppercase", marginTop: "4px" }}>Brands Served</p>
               </div>
               <div style={{ width: "1px", backgroundColor: "rgba(7,80,60,0.12)", margin: "0 20px" }} />
               <div style={{ flex: 1 }}>
                 <p style={{ fontFamily: "var(--font-bebas)", fontSize: "36px", fontWeight: 800, color: "#07503c", lineHeight: 1, letterSpacing: "-0.02em", margin: 0 }}>RM 2M+</p>
-                <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "9px", fontWeight: 700, color: "rgba(7,80,60,0.68)", letterSpacing: "0.14em", textTransform: "uppercase", marginTop: "4px" }}>Ad Spend Managed</p>
+                <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "11px", fontWeight: 700, color: "rgba(7,80,60,0.68)", letterSpacing: "0.14em", textTransform: "uppercase", marginTop: "4px" }}>Ad Spend Managed</p>
               </div>
             </div>
 

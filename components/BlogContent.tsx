@@ -257,7 +257,7 @@ export default function BlogContent({ blocks, faqs }: BlogContentProps) {
               <p
                 style={{
                   fontFamily: "var(--font-montserrat)",
-                  fontSize: "10.5px",
+                  fontSize: "11.5px",
                   fontWeight: 700,
                   letterSpacing: "0.1em",
                   textTransform: "uppercase",
@@ -472,11 +472,11 @@ export default function BlogContent({ blocks, faqs }: BlogContentProps) {
                       {block.items.map((stat, j) => (
                         <div key={j} style={{ borderRadius: "14px", border: "1px solid rgba(7,80,60,0.12)", background: "#ffffff", padding: "clamp(14px,2vw,20px)", textAlign: "center" }}>
                           <div style={{ fontFamily: "var(--font-bebas)", fontSize: "clamp(26px,3vw,38px)", color: "#07503c", lineHeight: 1 }}>{stat.value}</div>
-                          <div style={{ fontFamily: "var(--font-montserrat)", fontSize: "10.5px", color: "rgba(6,31,23,0.6)", marginTop: 6, lineHeight: 1.4 }}>{stat.label}</div>
+                          <div style={{ fontFamily: "var(--font-montserrat)", fontSize: "11.5px", color: "rgba(6,31,23,0.6)", marginTop: 6, lineHeight: 1.4 }}>{stat.label}</div>
                         </div>
                       ))}
                     </div>
-                    <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "11px", color: "rgba(6,31,23,0.45)", marginTop: 10 }}>
+                    <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "12px", color: "rgba(6,31,23,0.45)", marginTop: 10 }}>
                       Source:{" "}
                       <a href={block.sourceHref} target="_blank" rel="noopener noreferrer" style={{ color: "rgba(7,80,60,0.6)" }}>
                         {block.sourceLabel}

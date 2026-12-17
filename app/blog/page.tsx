@@ -3,9 +3,9 @@ import BlogIndex from "@/components/BlogIndex";
 import CtaStrip from "@/components/CtaStrip";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  title: { absolute: "Digital Marketing Blog Malaysia | Millecube Digital" },
   description:
-    "Guides and data-backed resources on digital marketing in Malaysia — Meta Ads, Google Ads, SEO, social media management, and marketplace growth, from Millecube Digital.",
+    "Data-backed guides to digital marketing in Malaysia: Meta Ads, Google Ads, SEO, social media and Shopee growth, written by the Millecube Digital team.",
   keywords: [
     "digital marketing blog Malaysia",
     "digital marketing agency Malaysia guide",

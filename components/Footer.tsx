@@ -6,6 +6,7 @@ import Link from "next/link";
 const serviceLinks = [
   { label: "Social Media Marketing", href: "/services/social-media" },
   { label: "Media Advertisement", href: "/services/media-advertisement" },
+  { label: "Google Ads", href: "/services/google-ads" },
   { label: "Marketplace Management", href: "/services/marketplace-management" },
   { label: "SEO & Search", href: "/services/seo" },
   { label: "Website & Landing Pages", href: "/services/website" },
@@ -18,6 +19,11 @@ const companyLinks = [
   { label: "Our Work", href: "/work" },
   { label: "Contact", href: "/contact" },
   { label: "Services", href: "/services" },
+  { label: "Blog", href: "/blog" },
+  { label: "Facebook Ads Guide", href: "/blog/facebook-ads-malaysia-sme-guide" },
+  { label: "Choosing an Agency", href: "/blog/digital-marketing-agency-malaysia-guide" },
+  { label: "Digital Marketing Agency Penang", href: "/digital-marketing-agency-penang" },
+  { label: "Web Design Penang", href: "/web-design-penang" },
 ];
 
 const socialLinks = [
@@ -125,12 +131,12 @@ export default function Footer() {
             >
               SERVICES
             </p>
-            <ul className="flex flex-col gap-3">
+            <ul className="flex flex-col gap-1">
               {serviceLinks.map((s) => (
                 <li key={s.label}>
                   <Link
                     href={s.href}
-                    className="text-xs transition-colors duration-200"
+                    className="text-xs inline-block py-1.5 transition-colors duration-200"
                     style={{
                       color: "rgba(255,255,255,0.65)",
                       fontFamily: "var(--font-montserrat)",
@@ -153,12 +159,12 @@ export default function Footer() {
             >
               COMPANY
             </p>
-            <ul className="flex flex-col gap-3">
+            <ul className="flex flex-col gap-1">
               {companyLinks.map((l) => (
                 <li key={l.label}>
                   <Link
                     href={l.href}
-                    className="text-xs transition-colors duration-200"
+                    className="text-xs inline-block py-1.5 transition-colors duration-200"
                     style={{
                       color: "rgba(255,255,255,0.65)",
                       fontFamily: "var(--font-montserrat)",
@@ -181,11 +187,11 @@ export default function Footer() {
             >
               GET IN TOUCH
             </p>
-            <ul className="flex flex-col gap-3">
+            <ul className="flex flex-col gap-1">
               <li>
                 <Link
                   href="mailto:hello@millecube.com"
-                  className="text-xs transition-colors duration-200"
+                  className="text-xs inline-block py-1.5 transition-colors duration-200"
                   style={{
                     color: "rgba(255,255,255,0.65)",
                     fontFamily: "var(--font-montserrat)",
@@ -201,7 +207,7 @@ export default function Footer() {
                   href="https://wa.me/60164963875"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs transition-colors duration-200"
+                  className="text-xs inline-block py-1.5 transition-colors duration-200"
                   style={{
                     color: "rgba(255,255,255,0.65)",
                     fontFamily: "var(--font-montserrat)",
@@ -244,7 +250,7 @@ export default function Footer() {
               <Link
                 key={l.label}
                 href={l.href}
-                className="text-xs transition-colors duration-200"
+                className="text-xs inline-block py-1.5 transition-colors duration-200"
                 style={{
                   color: "rgba(255,255,255,0.65)",
                   fontFamily: "var(--font-montserrat)",

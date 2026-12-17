@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import InnerHero from "@/components/InnerHero";
 import ServiceContent from "@/components/ServiceContent";
 import CtaStrip from "@/components/CtaStrip";
+import ServiceSchema from "@/components/ServiceSchema";
 
 const faqs = [
   {
@@ -46,7 +47,7 @@ const faqSchema = {
 export const metadata: Metadata = {
   title: "SEO Agency Malaysia & Penang",
   description:
-    "SEO agency and SEO services for businesses across Malaysia, including Penang, Kedah, and Kuching. SEO packages with keyword strategy, technical SEO, local SEO, and organic traffic that compounds — first-page rankings within 90-120 days, tracked via Google Search Console.",
+    "SEO agency in Malaysia and Penang. Technical SEO, keyword strategy, local SEO and content — rankings tracked monthly in Google Search Console. Get a quote.",
   keywords: [
     "SEO agency Malaysia",
     "SEO services Malaysia",
@@ -57,8 +58,8 @@ export const metadata: Metadata = {
     "Penang SEO agency",
     "SEO services Penang",
     "SEO company Penang",
-    "SEO agency Kedah",
-    "SEO Kuching",
+    "SEO Penang",
+    "SEO George Town",
     "search engine optimization Malaysia",
     "technical SEO Malaysia",
     "Google ranking Malaysia",
@@ -77,15 +78,17 @@ export const metadata: Metadata = {
 export default function SeoPage() {
   return (
     <main>
+      <ServiceSchema name="SEO Services" description="SEO agency in Malaysia and Penang. Technical SEO, keyword strategy, local SEO and content — rankings tracked monthly in Google Search Console. Get a quote." slug="seo" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <InnerHero
         bgImage="/hero-bg.webp"
+        labelAsH1
         label="SEO AGENCY MALAYSIA"
         title="Traffic that pays you back."
-        subtitle="An SEO agency for businesses across Malaysia, including Penang, Kedah, and Kuching — we grow your Google rankings for keywords your customers actually search, no black-hat tactics, no lock-in, and no promises we can't keep."
+        subtitle="An SEO agency based in George Town, Penang, serving businesses across Malaysia — we grow your Google rankings for keywords your customers actually search, no black-hat tactics, no lock-in, and no promises we can't keep."
       />
       <ServiceContent
         slug="seo"
@@ -96,7 +99,7 @@ export default function SeoPage() {
         ]}
         featuresLabel="WHAT WE DO"
         featuresHeadline="Technical SEO and content that builds lasting visibility."
-        featuresBody="As an SEO agency serving businesses across Malaysia, including Penang, Kedah, and Kuching, we fix what's broken under the hood, research the keywords your buyers use, and build the content that earns your way to page 1 — and keeps you there. SEO done right is the lowest cost-per-lead channel you'll ever have."
+        featuresBody="As a Penang SEO agency serving businesses across Malaysia, we fix what's broken under the hood, research the keywords your buyers use, and build the content that earns your way to page 1 — and keeps you there. SEO done right is the lowest cost-per-lead channel you'll ever have."
         features={[
           {
             name: "Technical SEO",
@@ -151,6 +154,7 @@ export default function SeoPage() {
         ]}
         ctaText="Grow my search traffic"
         faqs={faqs}
+        relatedGuide={{ title: "What Does a Digital Marketing Agency in Malaysia Do?", href: "/blog/digital-marketing-agency-malaysia-guide" }}
       />
       <CtaStrip />
     </main>

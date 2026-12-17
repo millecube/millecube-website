@@ -120,7 +120,7 @@ export default function Services() {
           <div style={{ position: "relative", zIndex: 1 }}>
             <p
               style={{
-                fontSize: "10px",
+                fontSize: "11.5px",
                 fontWeight: 700,
                 letterSpacing: "0.28em",
                 textTransform: "uppercase",
@@ -314,7 +314,7 @@ export default function Services() {
                       </h3>
                       <p
                         style={{
-                          fontSize: "10.5px",
+                          fontSize: "11.5px",
                           fontWeight: 700,
                           color: "#FFD600",
                           fontFamily: "var(--font-montserrat)",
@@ -424,7 +424,7 @@ export default function Services() {
               >
                 <p
                   style={{
-                    fontSize: "10px",
+                    fontSize: "11.5px",
                     fontWeight: 700,
                     letterSpacing: "0.24em",
                     textTransform: "uppercase",

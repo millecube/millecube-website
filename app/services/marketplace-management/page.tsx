@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import InnerHero from "@/components/InnerHero";
 import ServiceContent from "@/components/ServiceContent";
 import CtaStrip from "@/components/CtaStrip";
+import ServiceSchema from "@/components/ServiceSchema";
 
 const faqs = [
   {
@@ -36,9 +37,9 @@ const faqSchema = {
 };
 
 export const metadata: Metadata = {
-  title: "Shopee Lazada TikTok Shop Management Malaysia",
+  title: { absolute: "Shopee Lazada TikTok Shop Management Malaysia | Millecube" },
   description:
-    "Shopee, Lazada, and TikTok Shop managed end-to-end for Malaysian sellers. Store setup, listing optimisation, in-platform ads, TikTok Shop affiliate coordination, and monthly reporting — one team, from RM 2,000/month per platform.",
+    "Shopee, Lazada and TikTok Shop management in Malaysia: store setup, listings, in-platform ads and affiliates. One team, from RM 2,000/month per platform.",
   keywords: [
     "Shopee management Malaysia",
     "Lazada seller management Malaysia",
@@ -63,13 +64,15 @@ export const metadata: Metadata = {
 export default function MarketplaceManagementPage() {
   return (
     <main>
+      <ServiceSchema name="Shopee, Lazada & TikTok Shop Management" description="Shopee, Lazada and TikTok Shop management in Malaysia: store setup, listings, in-platform ads and affiliates. One team, from RM 2,000/month per platform." slug="marketplace-management" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <InnerHero
         bgImage="/hero-bg2.webp"
-        label="MARKETPLACE MANAGEMENT"
+        labelAsH1
+        label="SHOPEE, LAZADA & TIKTOK SHOP MANAGEMENT MALAYSIA"
         title="More sales on Shopee, Lazada, and TikTok Shop."
         subtitle="We manage your entire marketplace presence — listings, campaigns, chat, and fulfilment coordination — so you can focus on your product."
       />
@@ -147,6 +150,7 @@ export default function MarketplaceManagementPage() {
         ]}
         ctaText="Manage my marketplace"
         faqs={faqs}
+        relatedGuide={{ title: "What Does a Digital Marketing Agency in Malaysia Do?", href: "/blog/digital-marketing-agency-malaysia-guide" }}
       />
       <CtaStrip />
     </main>

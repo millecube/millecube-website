@@ -26,7 +26,8 @@ export default function ServicesPage() {
   return (
     <main>
       <InnerHero
-        label="WHAT WE DO"
+        labelAsH1
+        label="DIGITAL MARKETING SERVICES MALAYSIA"
         title="Every channel your revenue depends on."
         subtitle="We manage paid media, marketplace stores, SEO, websites, and creative — each tracked back to business outcomes."
         bgImage="/service-bg1.webp"

@@ -67,7 +67,7 @@ export default function CtaStrip() {
               style={{
                 display: "inline-block",
                 width: "fit-content",
-                fontSize: "9.5px",
+                fontSize: "11px",
                 fontWeight: 700,
                 letterSpacing: "0.26em",
                 textTransform: "uppercase",

@@ -150,7 +150,7 @@ export default function AboutContent() {
                   <p
                     style={{
                       fontFamily: "var(--font-montserrat)",
-                      fontSize: "8px",
+                      fontSize: "11px",
                       fontWeight: 700,
                       letterSpacing: "0.22em",
                       textTransform: "uppercase",
@@ -194,7 +194,7 @@ export default function AboutContent() {
             <p
               style={{
                 fontFamily: "var(--font-montserrat)",
-                fontSize: "9.5px",
+                fontSize: "11px",
                 fontWeight: 700,
                 letterSpacing: "0.28em",
                 textTransform: "uppercase",
@@ -289,7 +289,7 @@ export default function AboutContent() {
                   <span
                     style={{
                       fontFamily: "var(--font-montserrat)",
-                      fontSize: "10.5px",
+                      fontSize: "11.5px",
                       color: "rgba(7,80,60,0.65)",
                       textTransform: "uppercase",
                       letterSpacing: "0.10em",
@@ -321,7 +321,7 @@ export default function AboutContent() {
             transition={{ duration: 0.6, ease }}
             style={{
               fontFamily: "var(--font-montserrat)",
-              fontSize: "9.5px",
+              fontSize: "11px",
               fontWeight: 700,
               letterSpacing: "0.28em",
               textTransform: "uppercase",
@@ -428,7 +428,7 @@ export default function AboutContent() {
                       display: "inline-flex",
                       alignSelf: "flex-start",
                       fontFamily: "var(--font-montserrat)",
-                      fontSize: "8.5px",
+                      fontSize: "11px",
                       fontWeight: 700,
                       letterSpacing: "0.20em",
                       textTransform: "uppercase",
@@ -573,7 +573,7 @@ export default function AboutContent() {
                       display: "inline-flex",
                       alignSelf: "flex-start",
                       fontFamily: "var(--font-montserrat)",
-                      fontSize: "8.5px",
+                      fontSize: "11px",
                       fontWeight: 700,
                       letterSpacing: "0.20em",
                       textTransform: "uppercase",
@@ -694,7 +694,7 @@ export default function AboutContent() {
             transition={{ duration: 0.6, ease }}
             style={{
               fontFamily: "var(--font-montserrat)",
-              fontSize: "9.5px",
+              fontSize: "11px",
               fontWeight: 700,
               letterSpacing: "0.28em",
               textTransform: "uppercase",

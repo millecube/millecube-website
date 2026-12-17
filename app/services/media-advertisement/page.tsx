@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import InnerHero from "@/components/InnerHero";
 import ServiceContent from "@/components/ServiceContent";
 import CtaStrip from "@/components/CtaStrip";
+import ServiceSchema from "@/components/ServiceSchema";
 
 const faqs = [
   {
@@ -38,7 +39,7 @@ const faqSchema = {
 export const metadata: Metadata = {
   title: "Meta Ads & Facebook Ads Agency Malaysia",
   description:
-    "Meta Ads (Facebook & Instagram), Google Ads, and TikTok Ads for Malaysian SMEs — tracked to every ringgit. Average 3.8x ROAS, 62% cost-per-sale reduction, month-to-month. Serving businesses across Malaysia, including Penang, Petaling Jaya, Kuala Lumpur, and Johor Bahru.",
+    "Meta Ads and Facebook Ads agency in Malaysia. Facebook, Instagram, Google and TikTok Ads tracked to every ringgit — average 3.8x ROAS, month-to-month.",
   keywords: [
     "Meta Ads agency Malaysia",
     "Facebook ads agency Malaysia",
@@ -67,13 +68,15 @@ export const metadata: Metadata = {
 export default function MediaAdvertisementPage() {
   return (
     <main>
+      <ServiceSchema name="Meta Ads & Facebook Ads Management" description="Meta Ads and Facebook Ads agency in Malaysia. Facebook, Instagram, Google and TikTok Ads tracked to every ringgit — average 3.8x ROAS, month-to-month." slug="media-advertisement" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <InnerHero
         bgImage="/hero-bg2.webp"
-        label="META ADS · FACEBOOK ADS · GOOGLE ADS"
+        labelAsH1
+        label="META ADS & FACEBOOK ADS AGENCY MALAYSIA"
         title="Ad spend you can trace to a sale."
         subtitle="A Meta Ads and Facebook Ads agency for Malaysian SMEs — Meta Ads (Facebook & Instagram), Google Ads, and TikTok Ads managed for businesses across Malaysia, including Penang, Petaling Jaya, Kuala Lumpur, and Johor Bahru, who need every ringgit to count, measured in leads, sales, and ROAS, not impressions."
       />
@@ -150,6 +153,7 @@ export default function MediaAdvertisementPage() {
         ]}
         ctaText="Start your ads"
         faqs={faqs}
+        relatedGuide={{ title: "Facebook Ads for Malaysian SMEs: A 2026 Starter Guide", href: "/blog/facebook-ads-malaysia-sme-guide" }}
       />
       <CtaStrip />
     </main>

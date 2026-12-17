@@ -37,7 +37,7 @@ function MarqueeTrack() {
             <span
               style={{
                 fontFamily: "var(--font-montserrat)",
-                fontSize: "10px",
+                fontSize: "11.5px",
                 fontWeight: 700,
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
@@ -333,7 +333,7 @@ function ServiceCard({ item }: { item: SvcItem }) {
                   key={p}
                   style={{
                     fontFamily: "var(--font-montserrat)",
-                    fontSize: "8px",
+                    fontSize: "11px",
                     fontWeight: 700,
                     letterSpacing: "0.14em",
                     textTransform: "uppercase",
@@ -462,7 +462,7 @@ function FeaturedCard({ item }: { item: SvcItem }) {
               style={{
                 display: "inline-flex",
                 fontFamily: "var(--font-montserrat)",
-                fontSize: "8.5px",
+                fontSize: "11px",
                 fontWeight: 700,
                 letterSpacing: "0.20em",
                 textTransform: "uppercase",
@@ -521,7 +521,7 @@ function FeaturedCard({ item }: { item: SvcItem }) {
                   key={p}
                   style={{
                     fontFamily: "var(--font-montserrat)",
-                    fontSize: "8px",
+                    fontSize: "11px",
                     fontWeight: 700,
                     letterSpacing: "0.14em",
                     textTransform: "uppercase",
@@ -544,7 +544,7 @@ function FeaturedCard({ item }: { item: SvcItem }) {
                 backgroundColor: "#FFD600",
                 color: "#07503c",
                 fontFamily: "var(--font-montserrat)",
-                fontSize: "11px",
+                fontSize: "12px",
                 fontWeight: 700,
                 padding: "9px 8px 9px 18px",
                 borderRadius: "100px",

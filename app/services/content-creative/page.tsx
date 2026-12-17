@@ -2,9 +2,39 @@ import type { Metadata } from "next";
 import InnerHero from "@/components/InnerHero";
 import ServiceContent from "@/components/ServiceContent";
 import CtaStrip from "@/components/CtaStrip";
+import ServiceSchema from "@/components/ServiceSchema";
+
+const faqs = [
+  {
+    q: "What kind of content do you produce?",
+    a: "Ad creatives for Meta, TikTok and Google, social media posts and carousels, short-form video for Reels and TikTok, and ad and landing page copywriting. Everything is made for the platform it runs on, not resized from one master design.",
+  },
+  {
+    q: "Can you write copy in Chinese?",
+    a: "Yes. We write in English and Simplified Chinese, matched to the audience each campaign targets, including Xiaohongshu content for Chinese-speaking customers.",
+  },
+  {
+    q: "How do you know which creative is working?",
+    a: "Creative for paid campaigns is tested against real performance data: click-through rate, cost per result and conversion rate. Winning concepts get more variations; weak ones are retired. You see the results in the monthly report.",
+  },
+  {
+    q: "Do I need to provide photos and videos?",
+    a: "Not always. We can work with your existing product photos and footage, shoot new content, or produce designed assets that need no shoot. We agree the approach in the brief.",
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
 
 export const metadata: Metadata = {
-  title: "Ad Creative & Content Production Malaysia",
+  title: { absolute: "Ad Creative & Content Production Malaysia | Millecube" },
   description:
     "Ad creative, copywriting, and short-form video for Malaysian businesses — built to stop the scroll and drive action on Meta, TikTok, and Google campaigns.",
   keywords: [
@@ -26,9 +56,15 @@ export const metadata: Metadata = {
 export default function ContentCreativePage() {
   return (
     <main>
+      <ServiceSchema name="Ad Creative & Content Production" description="Ad creative, copywriting, and short-form video for Malaysian businesses — built to stop the scroll and drive action on Meta, TikTok, and Google campaigns." slug="content-creative" />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <InnerHero
         bgImage="/hero-bg.webp"
-        label="CONTENT & CREATIVE"
+        labelAsH1
+        label="AD CREATIVE & CONTENT PRODUCTION MALAYSIA"
         title="Creative that earns attention."
         subtitle="We produce ad creative, social content, and copywriting for brands that can't afford to be forgettable — platform-native, tested, and built for performance."
       />
@@ -98,6 +134,7 @@ export default function ContentCreativePage() {
           "Email copywriting",
         ]}
         ctaText="Get creative produced"
+        faqs={faqs}
       />
       <CtaStrip />
     </main>

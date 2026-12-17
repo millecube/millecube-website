@@ -188,7 +188,7 @@ export default function ContactForm() {
                 {step > s.num ? "✓" : s.num}
               </motion.span>
               <span style={{
-                fontSize: "9px", fontFamily: "var(--font-montserrat)", fontWeight: 600,
+                fontSize: "11px", fontFamily: "var(--font-montserrat)", fontWeight: 600,
                 letterSpacing: "0.06em", textTransform: "uppercase",
                 color: step >= s.num ? "#07503c" : "rgba(7,80,60,0.62)",
                 transition: "color 300ms ease",
@@ -268,7 +268,7 @@ export default function ContactForm() {
                     type="button"
                     onClick={() => toggleSvc(svc)}
                     style={{
-                      fontFamily: "var(--font-montserrat)", fontSize: "11.5px", fontWeight: 600,
+                      fontFamily: "var(--font-montserrat)", fontSize: "12px", fontWeight: 600,
                       padding: "8px 15px", borderRadius: "100px", cursor: "pointer",
                       border: `1px solid ${active ? "#07503c" : "rgba(7,80,60,0.18)"}`,
                       background: active ? "#07503c" : "transparent",
@@ -295,7 +295,7 @@ export default function ContactForm() {
             <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               <div>
                 <p style={{
-                  fontFamily: "var(--font-montserrat)", fontSize: "9.5px", fontWeight: 700,
+                  fontFamily: "var(--font-montserrat)", fontSize: "11px", fontWeight: 700,
                   letterSpacing: "0.14em", textTransform: "uppercase",
                   color: "rgba(7,80,60,0.65)", marginBottom: "10px",
                 }}>
@@ -310,7 +310,7 @@ export default function ContactForm() {
                         type="button"
                         onClick={() => setF("budget", b)}
                         style={{
-                          fontFamily: "var(--font-montserrat)", fontSize: "11px", fontWeight: 600,
+                          fontFamily: "var(--font-montserrat)", fontSize: "12px", fontWeight: 600,
                           padding: "7px 14px", borderRadius: "100px", cursor: "pointer",
                           border: `1px solid ${active ? "#07503c" : "rgba(7,80,60,0.18)"}`,
                           background: active ? "#07503c" : "transparent",

@@ -163,7 +163,7 @@ function GalleryCard({ item }: { item: GalleryItem }) {
               style={{
                 display: "inline-flex",
                 alignSelf: "flex-start",
-                fontSize: "8px",
+                fontSize: "11px",
                 fontWeight: 700,
                 letterSpacing: "0.20em",
                 textTransform: "uppercase",
@@ -246,7 +246,7 @@ export default function Portfolio() {
         >
           <p
             style={{
-              fontSize: "9.5px",
+              fontSize: "11px",
               fontWeight: 700,
               letterSpacing: "0.26em",
               textTransform: "uppercase",

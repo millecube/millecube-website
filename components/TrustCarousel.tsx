@@ -90,7 +90,7 @@ export default function TrustCarousel() {
           <span
             style={{
               display: "inline-block",
-              fontSize: "9.5px",
+              fontSize: "11px",
               fontWeight: 700,
               letterSpacing: "0.22em",
               textTransform: "uppercase",
@@ -302,7 +302,7 @@ export default function TrustCarousel() {
                           <p
                             style={{
                               fontFamily: "var(--font-montserrat)",
-                              fontSize: "11.5px",
+                              fontSize: "12px",
                               lineHeight: 1.55,
                               color: "rgba(255,255,255,0.72)" }}
                           >

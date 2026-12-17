@@ -7,7 +7,7 @@ import CtaStrip from "@/components/CtaStrip";
 export const metadata: Metadata = {
   title: "About Millecube Digital",
   description:
-    "Millecube is a technical-first digital marketing agency from Penang, Malaysia (Cadoo Venture Sdn. Bhd.). We manage Meta Ads, Google Ads, and marketplaces for Malaysian SMEs — tracked to revenue, not vanity.",
+    "Meet Millecube, a technical-first digital marketing agency from Penang. We run Meta Ads, Google Ads and marketplaces for Malaysian SMEs — tracked to revenue.",
   keywords: [
     "about Millecube Digital",
     "digital marketing agency Penang",

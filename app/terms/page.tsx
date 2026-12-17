@@ -26,7 +26,7 @@ export default function TermsPage() {
           lineHeight: 1.75,
         }}
       >
-        <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.2em", color: "#07503c", marginBottom: "16px", textTransform: "uppercase" }}>
+        <p style={{ fontSize: "12px", fontWeight: 700, letterSpacing: "0.2em", color: "#07503c", marginBottom: "16px", textTransform: "uppercase" }}>
           Legal
         </p>
         <h1 style={{ fontFamily: "var(--font-bebas)", fontSize: "clamp(36px, 5vw, 60px)", fontWeight: 800, color: "#061f17", lineHeight: 1.05, marginBottom: "8px" }}>

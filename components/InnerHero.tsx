@@ -15,9 +15,15 @@ interface InnerHeroProps {
   subtitle?: string;
   breadcrumbs?: Breadcrumb[];
   bgImage?: string;
+  /** SEO: render the keyword label as the page's <h1> and the slogan as a styled <p>. Visual output is identical. */
+  labelAsH1?: boolean;
 }
 
-export default function InnerHero({ label, title, subtitle, breadcrumbs, bgImage }: InnerHeroProps) {
+// Hero text paints on first render (opacity stays 1) and only slides in — fading in from opacity 0
+// made Google measure LCP after hydration (5.7s on mobile, Oct 2026 audit).
+export default function InnerHero({ label, title, subtitle, breadcrumbs, bgImage, labelAsH1 = false }: InnerHeroProps) {
+  const LabelTag = labelAsH1 ? motion.h1 : motion.p;
+  const TitleTag = labelAsH1 ? motion.p : motion.h1;
   return (
     <section
       className={bgImage ? "pt-32 pb-28" : "pt-32 pb-20"}
@@ -102,7 +108,7 @@ export default function InnerHero({ label, title, subtitle, breadcrumbs, bgImage
             </Link>
             {breadcrumbs.map((crumb) => (
               <span key={crumb.href} className="flex items-center gap-2">
-                <span style={{ color: "rgba(255,255,255,0.55)", fontSize: "10px" }}>›</span>
+                <span style={{ color: "rgba(255,255,255,0.55)", fontSize: "11.5px" }}>›</span>
                 <Link
                   href={crumb.href}
                   className="text-xs font-medium transition-colors duration-200"
@@ -117,17 +123,17 @@ export default function InnerHero({ label, title, subtitle, breadcrumbs, bgImage
           </motion.div>
         )}
 
-        <motion.p
+        <LabelTag
           className="text-xs font-bold tracking-[0.28em] mb-5"
-          style={{ color: "#32cd32", fontFamily: "var(--font-montserrat)" }}
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
+          style={{ color: "#32cd32", fontFamily: "var(--font-montserrat)", lineHeight: 1.6 }}
+          initial={{ y: 16 }}
+          animate={{ y: 0 }}
           transition={{ duration: 0.5 }}
         >
           {label}
-        </motion.p>
+        </LabelTag>
 
-        <motion.h1
+        <TitleTag
           className="font-display max-w-3xl"
           style={{
             fontFamily: "var(--font-bebas)",
@@ -135,12 +141,12 @@ export default function InnerHero({ label, title, subtitle, breadcrumbs, bgImage
             lineHeight: 1,
             color: "#ffffff",
           }}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ y: 20 }}
+          animate={{ y: 0 }}
           transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
         >
           {title}
-        </motion.h1>
+        </TitleTag>
 
         {subtitle && (
           <motion.p
@@ -150,8 +156,8 @@ export default function InnerHero({ label, title, subtitle, breadcrumbs, bgImage
               fontFamily: "var(--font-montserrat)",
               lineHeight: 1.8,
             }}
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ y: 16 }}
+            animate={{ y: 0 }}
             transition={{ duration: 0.5, delay: 0.18 }}
           >
             {subtitle}

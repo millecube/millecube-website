@@ -85,7 +85,7 @@ export default function ServiceCarousel({ currentSlug }: ServiceCarouselProps) {
         <p
           style={{
             fontFamily: "var(--font-montserrat)",
-            fontSize: "9.5px",
+            fontSize: "11px",
             fontWeight: 700,
             letterSpacing: "0.28em",
             color: "#32cd32",
@@ -186,7 +186,7 @@ export default function ServiceCarousel({ currentSlug }: ServiceCarouselProps) {
                         background: "rgba(255,255,255,0.10)",
                         color: "#ffffff",
                         fontFamily: "var(--font-montserrat)",
-                        fontSize: "7.5px",
+                        fontSize: "11px",
                         fontWeight: 600,
                         letterSpacing: "0.18em",
                         textTransform: "uppercase",
@@ -223,7 +223,7 @@ export default function ServiceCarousel({ currentSlug }: ServiceCarouselProps) {
                       <p
                         style={{
                           fontFamily: "var(--font-montserrat)",
-                          fontSize: "11px",
+                          fontSize: "12px",
                           color: "rgba(255,255,255,0.52)",
                           margin: 0,
                           lineHeight: 1.5,

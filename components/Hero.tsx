@@ -119,6 +119,22 @@ export default function Hero() {
       >
         <h1
           style={{
+            fontFamily: "var(--font-montserrat)",
+            fontSize: "12px",
+            fontWeight: 700,
+            letterSpacing: "0.28em",
+            lineHeight: 1.6,
+            color: "#32cd32",
+            textTransform: "uppercase",
+            margin: "0 0 18px 0",
+            animation: "heroRise 0.60s cubic-bezier(0.32,0.72,0,1) both",
+          }}
+        >
+          Meta Ads &amp; Social Media Agency Malaysia
+        </h1>
+
+        <p
+          style={{
             fontFamily: "var(--font-bebas)",
             fontWeight: 800,
             fontSize: "clamp(42px, 5.8vw, 80px)",
@@ -127,13 +143,14 @@ export default function Hero() {
             color: "#ffffff",
             maxWidth: "1060px",
             textShadow: "0 2px 32px rgba(6,31,23,0.5)",
-            animation: "heroFadeUp 0.70s cubic-bezier(0.32,0.72,0,1) both",
+            margin: 0,
+            animation: "heroRise 0.70s cubic-bezier(0.32,0.72,0,1) both",
           }}
         >
           <span style={{ color: "#FFD600" }}>Strategy</span> built on data.
           <br />
           <span style={{ color: "#32cd32" }}>Results</span> measured in revenue.
-        </h1>
+        </p>
 
         <p
           style={{
@@ -144,7 +161,7 @@ export default function Hero() {
             fontFamily: "var(--font-montserrat)",
             lineHeight: 1.65,
             textShadow: "0 1px 12px rgba(6,31,23,0.6)",
-            animation: "heroFadeUp 0.80s 0.12s cubic-bezier(0.32,0.72,0,1) both",
+            animation: "heroRise 0.80s 0.12s cubic-bezier(0.32,0.72,0,1) both",
           }}
         >
           Meta Ads, social media, Google & marketplace — fully managed.
@@ -186,6 +203,11 @@ export default function Hero() {
       </div>
 
       <style>{`
+        /* Text above the fold only slides (opacity stays 1) so it counts for LCP on first paint */
+        @keyframes heroRise {
+          from { transform: translateY(24px); }
+          to   { transform: translateY(0); }
+        }
         @keyframes heroFadeUp {
           from { opacity: 0; transform: translateY(24px); }
           to   { opacity: 1; transform: translateY(0); }

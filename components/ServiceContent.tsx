@@ -40,6 +40,8 @@ interface ServiceContentProps {
   deliverables: string[];
   ctaText: string;
   faqs?: ServiceFaq[];
+  /** Internal link to a related blog guide, shown under the FAQs. */
+  relatedGuide?: { title: string; href: string };
 }
 
 const EASE_SHARP: [number, number, number, number] = [0.32, 0.72, 0, 1];
@@ -59,6 +61,7 @@ export default function ServiceContent({
   deliverables,
   ctaText,
   faqs,
+  relatedGuide,
 }: ServiceContentProps) {
   return (
     <>
@@ -109,7 +112,7 @@ export default function ServiceContent({
                 transition={{ duration: 0.55, ease: EASE_SMOOTH }}
                 style={{
                   fontFamily: "var(--font-montserrat)",
-                  fontSize: "9.5px",
+                  fontSize: "11px",
                   fontWeight: 700,
                   letterSpacing: "0.28em",
                   color: "#07503c",
@@ -196,7 +199,7 @@ export default function ServiceContent({
                       <div
                         style={{
                           fontFamily: "var(--font-montserrat)",
-                          fontSize: "10px",
+                          fontSize: "11.5px",
                           color: "rgba(6,31,23,0.60)",
                           textTransform: "uppercase" as const,
                           letterSpacing: "0.10em",
@@ -652,7 +655,7 @@ export default function ServiceContent({
               transition={{ duration: 0.55, ease: EASE_SMOOTH }}
               style={{
                 fontFamily: "var(--font-montserrat)",
-                fontSize: "9.5px",
+                fontSize: "11px",
                 fontWeight: 700,
                 letterSpacing: "0.28em",
                 color: "#07503c",
@@ -732,6 +735,18 @@ export default function ServiceContent({
                 </motion.div>
               ))}
             </div>
+
+            {relatedGuide && (
+              <Link href={relatedGuide.href} className="svc-guide-link" style={{ textDecoration: "none" }}>
+                <span style={{ display: "block", fontFamily: "var(--font-montserrat)", fontSize: "12px", fontWeight: 700,
+                  letterSpacing: "0.2em", color: "#07503c", textTransform: "uppercase", marginBottom: 6 }}>
+                  Related guide
+                </span>
+                <span style={{ fontFamily: "var(--font-montserrat)", fontSize: "15px", fontWeight: 700, color: "#061f17", lineHeight: 1.45 }}>
+                  {relatedGuide.title} <span className="svc-guide-arrow" aria-hidden>→</span>
+                </span>
+              </Link>
+            )}
           </div>
         </section>
       )}
@@ -740,6 +755,22 @@ export default function ServiceContent({
       <ServiceCarousel currentSlug={slug} />
 
       <style>{`
+        .svc-guide-link {
+          display: block;
+          max-width: 760px;
+          margin-top: 22px;
+          padding: 18px 22px;
+          border-radius: 14px;
+          background: #ffffff;
+          border: 1px solid rgba(7,80,60,0.14);
+          border-left: 3px solid #32cd32;
+          transition: border-color 240ms cubic-bezier(0.32,0.72,0,1), transform 240ms cubic-bezier(0.32,0.72,0,1), box-shadow 240ms cubic-bezier(0.32,0.72,0,1);
+        }
+        .svc-guide-link:hover { border-color: rgba(7,80,60,0.28); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(7,80,60,0.08); }
+        .svc-guide-link:focus-visible { outline: 2px solid #32cd32; outline-offset: 3px; }
+        .svc-guide-link:active { transform: translateY(0); }
+        .svc-guide-arrow { display: inline-block; transition: transform 200ms ease; color: #32cd32; }
+        .svc-guide-link:hover .svc-guide-arrow { transform: translateX(4px); }
         .svc-features-grid {
           display: grid;
           grid-template-columns: 5fr 7fr;

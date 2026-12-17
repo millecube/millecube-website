@@ -12,6 +12,21 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ["framer-motion", "@phosphor-icons/react"],
   },
+  async headers() {
+    // Safe baseline security headers (Oct 2026 technical audit). No CSP yet —
+    // GTM/GA4/Meta pixel need a tested allow-list before one is added.
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+    ];
+  },
   async redirects() {
     // Legacy WordPress-site URLs still indexed in Google Search Console
     // (found in the 2026-09 GSC audit) — 301 them to their current
