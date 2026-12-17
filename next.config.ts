@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
   compress: true,
   experimental: {
     optimizePackageImports: ["framer-motion", "@phosphor-icons/react"],
+    agentUpgrade: "security",
   },
   async headers() {
     // Safe baseline security headers (Oct 2026 technical audit). No CSP yet —
